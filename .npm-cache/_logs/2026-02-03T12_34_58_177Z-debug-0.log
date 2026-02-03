@@ -1,0 +1,18 @@
+0 verbose cli /opt/homebrew/Cellar/node/25.1.0/bin/node /opt/homebrew/bin/npm
+1 info using npm@11.6.2
+2 info using node@v25.1.0
+3 silly config load:file:/opt/homebrew/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/bhargavteja/Desktop/PropTech/proptech-mvp/.npmrc
+5 silly config load:file:/Users/bhargavteja/.npmrc
+6 silly config load:file:/Users/bhargavteja/.npm-global/etc/npmrc
+7 verbose title npm run dev --port 3000 --hostname 127.0.0.1
+8 verbose argv "run" "dev" "--" "--port" "3000" "--hostname" "127.0.0.1"
+9 verbose logfile logs-max:10 dir:/Users/bhargavteja/Desktop/PropTech/proptech-mvp/.npm-cache/_logs/2026-02-03T12_34_58_177Z-
+10 verbose logfile /Users/bhargavteja/Desktop/PropTech/proptech-mvp/.npm-cache/_logs/2026-02-03T12_34_58_177Z-debug-0.log
+11 silly logfile done cleaning log files
+12 verbose cwd /Users/bhargavteja/Desktop/PropTech/proptech-mvp
+13 verbose os Darwin 23.5.0
+14 verbose node v25.1.0
+15 verbose npm  v11.6.2
+16 verbose exit 1
+17 verbose code 1
